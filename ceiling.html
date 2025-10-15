@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ceiling Materials - Rua Decor</title>
+    <style>
+           @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+        :root {
+            --color-primary: #8B4513; 
+            --color-light: #f9f9f9;
+            --color-shadow: rgba(0, 0, 0, 0.1);
+            --space-md: 16px;
+            --space-lg: 32px;
+            --radius-sm: 8px;
+            --transition-speed: 0.3s;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--color-light);
+            margin: 0;
+            padding: 0;
+            padding-top: var(--space-lg);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-md);
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: var(--space-lg);
+            padding-bottom: var(--space-md);
+            border-bottom: 2px solid var(--color-primary);
+        }
+
+        .page-header h1 {
+            color: var(--color-primary);
+            font-size: 2.2rem;
+            margin: 0;
+        }
+
+        
+        .image-grid {
+            display: grid;
+            grid-template-columns: 1fr; 
+            gap: var(--space-md);
+            padding: var(--space-md) 0;
+        }
+
+        
+        .image-card {
+            overflow: hidden;
+            border-radius: var(--radius-sm);
+            box-shadow: 0 4px 10px var(--color-shadow);
+            transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+            background-color: #fff;
+        }
+
+        .image-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .image-card img {
+            width: 100%;
+            
+            height: 250px; 
+            object-fit: cover;
+            display: block;
+            transition: opacity var(--transition-speed);
+        }
+        
+        
+        .placeholder-image {
+            background-color: var(--color-secondary); 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #555;
+            font-size: 1rem;
+            text-align: center;
+        }
+
+        
+        @media (min-width: 768px) {
+            .image-grid {
+                grid-template-columns: repeat(3, 1fr); 
+                gap: var(--space-lg);
+            }
+            .image-card img {
+                height: 300px; 
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="page-header">
+            <h1>CEILING, MATERIALS</h1>
+            <p>Stretch ceilings and false ceiling solutions.</p>
+        </header>
+
+        <section class="image-grid">
+            <div class="image-card">
+                <img src="assets/ceiling1.jpg" alt="Ceiling Material Example 1" class="placeholder-image">
+            </div>
+            <div class="image-card">
+                <img src="assets/ceiling2.jpg" alt="Ceiling Material Example 2" class="placeholder-image">
+            </div>
+            <div class="image-card">
+                <img src="assets/ceiling3.jpg" alt="Ceiling Material Example 3" class="placeholder-image">
+            </div>
+            <div class="image-card">
+                <img src="assets/ceiling4.jpg" alt="Ceiling Material Example 4" class="placeholder-image">
+            </div>
+            <div class="image-card">
+                <img src="assets/ceiling5.jpg" alt="Ceiling Material Example 5" class="placeholder-image">
+            </div>
+            <div class="image-card">
+                <img src="assets/ceiling6.jpg" alt="Ceiling Material Example 6" class="placeholder-image">
+            </div>
+            <div class="image-card">
+                <img src="assets/ceiling7.jpg" alt="Ceiling Material Example 7" class="placeholder-image">
+            </div>
+            <div class="image-card">
+                <img src="assets/ceiling8.jpg" alt="Ceiling Material Example 8" class="placeholder-image">
+            </div>
+            <div class="image-card">
+                <img src="assets/ceiling9.jpg" alt="Ceiling Material Example 9" class="placeholder-image">
+            </div>
+            <div class="image-card">
+                <img src="assets/ceiling10.jpg" alt="Ceiling Material Example 10" class="placeholder-image">
+            </div>
+            <div class="image-card">
+                <img src="assets/ceiling11.jpg" alt="Ceiling Material Example 11" class="placeholder-image">
+            </div>
+            <div class="image-card">
+                <img src="assets/ceiling12.jpg" alt="Ceiling Material Example 12" class="placeholder-image">
+            </div>
+        </section>
+    </div>
+</body>
+</html>
